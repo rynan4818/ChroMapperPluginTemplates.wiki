@@ -1,1 +1,1 @@
-Welcome to the ChroMapperPluginTemplates wiki!
+* [ChroMapper-プラグイン作成ガイドの日本語訳](https://github.com/rynan4818/ChroMapperPluginTemplates/wiki/ChroMapper-%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E4%BD%9C%E6%88%90%E3%82%AC%E3%82%A4%E3%83%89%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3)
