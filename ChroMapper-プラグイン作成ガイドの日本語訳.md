@@ -84,7 +84,7 @@ CMUIの主な使用例は高度なダイアログボックスを作成するこ�
 
 CMUIコンポーネントをアタッチしたい外部UI がある場合でも、`ComponentStoreSO.Instance.InstantiateCMUIComponentForComponentType` を使用してコンポーネントを追加できます。これらのコンポーネントの有効期間の管理はあなたの責任となるため、適切にキャッシュおよび破棄してください。
 
-どの CMUI コンポーネントが必要かは特に気にせず、タイプを処理できる CMUI コンポーネントだけが必要な場合は、`ComponentStoreSO.Instance.InstantiateCMUIComponentForHandledType` を使用することもできます。
+どのCMUIコンポーネントが欲しいかは特に気にせず、ある型を扱えるCMUIコンポーネントがあればいいという場合は、`ComponentStoreSO.Instance.InstantiateCMUIComponentForHandledType`を使うことも可能です。
 
 ## ExtensionButtons（拡張ボタン）
 エディタの右側ポップアウトパネルに表示する、独自のボタンを登録することができます。これは、プラグインの `Init` 関数か、エディタシーンが始まる前に行う必要があります。
